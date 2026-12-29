@@ -8,10 +8,21 @@
 </head>
 <body>
     <header>
-
+        <div class="container">
+            <a href="/">{{ AUTHOR }}</a>
+            <nav>
+                <a href="">About</a>
+                <a href="">Writing</a>
+                <a href="">Projects</a>
+                <a href="">News</a>
+                <a href="">Press</a>
+            </nav>
+        </div>
     </header>
     <main>
-        {% block content %}{% endblock %}
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
     </main>
 </body>
 </html>
