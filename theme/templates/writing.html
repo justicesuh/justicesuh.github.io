@@ -1,0 +1,12 @@
+<ul class="article-list">
+    {% for article in articles %}
+    <li>
+        <time datetime="{{ article.date.isoformat() }}">
+            {{ article.date.strftime('%Y-%m-%d') }}
+        </time>
+        <div>
+            <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+        </div>
+    </li>
+    {% endfor %}
+</ul>
