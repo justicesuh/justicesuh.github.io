@@ -1,3 +1,27 @@
+body {
+    font-family: "Public Sans", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+p {
+    padding: 0 0 1rem;
+}
+
+strong, b {
+    font-weight: 700;
+}
+
+em, i {
+    font-style: italic;
+}
+
 .container {
     max-width: 48rem;
     margin: 0 auto;
@@ -10,7 +34,9 @@ header .container {
     padding: 1.5rem;
 }
 
-header a {
+.sitename {
+    font-size: 1.25rem;
+    font-weight: 600;
     color: inherit;
     text-decoration: none;
 }
@@ -18,4 +44,15 @@ header a {
 nav {
     display: flex;
     gap: 1rem;
+}
+
+nav a {
+    font-size: 1rem;
+    font-weight: 400;
+    color: inherit;
+    text-decoration: none;
+}
+
+main .container {
+    padding: 0 1.5rem;
 }
