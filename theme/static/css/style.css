@@ -22,6 +22,15 @@ em, i {
     font-style: italic;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:active, a:visited {
+    color: inherit;
+}
+
 .container {
     max-width: 48rem;
     margin: 0 auto;
@@ -63,4 +72,21 @@ main .container {
 
 .page-title {
     margin-top: 0;
+}
+
+.news-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.news-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.news-list li time {
+    flex-shrink: 0;
 }
