@@ -2,6 +2,8 @@ body {
     font-family: "Public Sans", sans-serif;
     font-size: 1rem;
     font-weight: 400;
+    background: #fcfcfc;
+    color: #262626;
     margin: 0;
 }
 
@@ -22,13 +24,12 @@ em, i {
     font-style: italic;
 }
 
-a {
-    text-decoration: none;
-    color: inherit;
+a, a:active, a:visited {
+    color: #104e8e;
 }
 
-a:active, a:visited {
-    color: inherit;
+a:hover {
+    color: #0b3765;
 }
 
 .container {
@@ -41,6 +42,14 @@ header .container {
     justify-content: space-between;
     align-items: center;
     padding: 1.5rem;
+}
+
+header a, header a:active, header a:visited {
+    color: #262626;
+}
+
+header a:hover {
+    color: #262626;
 }
 
 .sitename {
@@ -89,4 +98,5 @@ main .container {
 
 .news-list li time {
     flex-shrink: 0;
+    color: #737373;
 }
