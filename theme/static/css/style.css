@@ -53,6 +53,14 @@ nav a {
     text-decoration: none;
 }
 
+nav a.active {
+    font-weight: 600;
+}
+
 main .container {
     padding: 0 1.5rem;
+}
+
+.page-title {
+    margin-top: 0;
 }
