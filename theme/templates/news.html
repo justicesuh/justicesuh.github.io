@@ -5,7 +5,11 @@
             {{ article.date.strftime('%Y-%m-%d') }}
         </time>
         <div>
-            <a href="{{ article.url }}">{{ article.title }}</a>
+            {% if article.link %}
+            <a href="{{ article.link }}">{{ article.title }}</a>
+            {% else %}
+            <p>{{ article.content }}</p>
+            {% endif %}
         </div>
     </li>
     {% endfor %}
