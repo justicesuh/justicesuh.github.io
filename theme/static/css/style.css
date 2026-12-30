@@ -99,4 +99,5 @@ main .container {
 .news-list li time {
     flex-shrink: 0;
     color: #737373;
+    font-variant-numeric: tabular-nums;
 }
