@@ -7,8 +7,10 @@
         <div>
             {% if article.link %}
             <a href="{{ article.link }}">{{ article.title }}</a>
-            {% else %}
+            {% elif article.content %}
             <p>{{ article.content }}</p>
+            {% else %}
+            <p>{{ article.title }}</p>
             {% endif %}
         </div>
     </li>
