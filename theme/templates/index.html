@@ -4,4 +4,21 @@
 <p>Software engineer by day, tinkerer by night</p>
 <p>A collection of my projects, thoughts, and other interests.</p>
 <p>You can find my resume <a href="">here</a>.</p>
+{% set posts = (articles | selectattr('category', 'equalto', 'writing') | list)[:3] %}
+{% if posts %}
+<h2>Recent Writing</h2>
+<ul class="article-list writing-list">
+    {% for article in posts %}
+    <li>
+        <time datetime="{{ article.date.isoformat() }}">
+            {{ article.date.strftime('%Y-%m-%d') }}
+        </time>
+        <div>
+            <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+        </div>
+    </li>
+    {% endfor %}
+</ul>
+<p><a href="{{ SITEURL }}/writing/">All Writing</a></p>
+{% endif %}
 {% endblock %}
