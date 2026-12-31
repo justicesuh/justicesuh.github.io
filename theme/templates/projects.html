@@ -1,0 +1,16 @@
+<ul class="article-list">
+    {% for article in articles %}
+    <li>
+        <time datetime="{{ article.date.year }}">
+            {{ article.date.year }}
+        </time>
+        <div>
+            <p>{% if article.link %}<a href="{{ article.link }}">{{ article.title }}</a>{% else %}{{ article.title }}{% endif %}</p>
+            {{ article.content }}
+            {% if article.tech %}
+            <p class="project-meta">{{ article.tech }}</p>
+            {% endif %}
+        </div>
+    </li>
+    {% endfor %}
+</ul>

@@ -111,6 +111,7 @@ main .container {
 
 .article-list li time {
     flex-shrink: 0;
+    width: 6.5rem;
     color: #737373;
     font-variant-numeric: tabular-nums;
 }
@@ -126,6 +127,10 @@ main .container {
 
 .writing-list a:hover, .writing-list a:focus-visible {
     text-decoration: underline;
+}
+
+.project-meta {
+    color: #737373;
 }
 
 article h2 {
