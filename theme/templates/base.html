@@ -15,9 +15,9 @@
         <div class="container">
             <a class="sitename" href="/">{{ SITENAME }}</a>
             <nav>
-                <a {% if category == "writing" %}class="active" {% endif %}href="/writing/">Writing</a>
-                <a {% if category == "projects" %}class="active" {% endif %}href="/projects/">Projects</a>
-                <a {% if category == "news" %}class="active" {% endif %}href="/news/">News</a>
+                {% for label, path in NAV_ITEMS %}
+                <a {% if category  == label | lower %}class="active" {% endif %}href="{{ SITEURL }}/{{ path }}">{{ label }}</a>
+                {% endfor %}
             </nav>
         </div>
     </header>

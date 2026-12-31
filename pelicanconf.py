@@ -20,3 +20,9 @@ CATEGORY_SAVE_AS = '{slug}/index.html'
 
 PAGE_URL = '{slug}/'
 PAGE_SAVE_AS = '{slug}/index.html'
+
+NAV_ITEMS = [
+    ('Writing', 'writing/'),
+    ('Projects', 'projects/'),
+    ('News', 'news/'),
+]
