@@ -4,6 +4,11 @@
 {% endblock %}
 {% block content %}
 <h1 class="page-title">{{ article.title }}</h1>
+{% if article.category == "writing" %}
+<time class="article-date" datetime="{{ article.date.isoformat() }}">
+    {{ article.date.strftime('%Y-%m-%d') }}
+</time>
+{% endif %}
 <article>
 {{ article.content }}
 </article>
