@@ -2,6 +2,7 @@ body {
     font-family: "Public Sans", sans-serif;
     font-size: 1rem;
     font-weight: 400;
+    line-height: 1.65;
     background: #fcfcfc;
     color: #262626;
     margin: 0;
@@ -13,7 +14,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 p {
-    padding: 0 0 1rem;
+    margin: 0 0 1.25rem;
+    padding: 0;
 }
 
 strong, b {
@@ -83,11 +85,11 @@ nav a.active {
 }
 
 main .container {
-    padding: 0 1.5rem;
+    padding: 0 1.5rem 4rem;
 }
 
 .page-title {
-    margin-top: 0;
+    margin: 0 0 1rem;
 }
 
 .article-list {
@@ -112,4 +114,12 @@ main .container {
 .article-list p {
     margin: 0;
     padding: 0;
+}
+
+article h2 {
+    margin: 2.5rem 0 0.75rem;
+}
+
+article h3 {
+    margin: 2rem 0 0.5rem;
 }
