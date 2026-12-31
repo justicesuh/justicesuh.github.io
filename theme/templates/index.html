@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% block content %}
 <h1 class="page-title">Hi, I'm {{ AUTHOR }}</h1>
-<p>Software engineer by day, tinkerer by night</p>
+<p>Software engineer by day, tinkerer by night.</p>
 <p>A collection of my projects, thoughts, and other interests.</p>
-<p>You can find my resume <a href="">here</a>.</p>
+<p>You can reach me by <a href="mailto:justice.suh@gmail.com">email</a>, or find me on <a href="https://github.com/justicesuh">GitHub</a> and <a href="https://www.linkedin.com/in/justicesuh/">LinkedIn</a>.</p>
 {% set posts = (articles | selectattr('category', 'equalto', 'writing') | list)[:3] %}
 {% if posts %}
 <h2>Recent Writing</h2>
