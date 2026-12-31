@@ -4,7 +4,22 @@ span.linenos { color: inherit; background-color: transparent; padding-left: 5px;
 td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
 span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
 .highlight .hll { background-color: #ffffcc }
-.highlight { background: #f8f8f8; }
+
+.highlight {
+    background: #f8f8f8;
+    border: 1px solid #e5e5e5;
+    border-radius: 0.5rem;
+    margin: 0 0 1.25rem;
+}
+
+.highlight pre {
+    margin: 0;
+    padding: 1rem 1.25rem;
+    overflow-x: auto;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
 .highlight .c { color: #8F5902; font-style: italic } /* Comment */
 .highlight .err { color: #A40000; border: 1px solid #EF2929 } /* Error */
 .highlight .g { color: #000 } /* Generic */
