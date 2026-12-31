@@ -10,7 +10,8 @@ OUTPUT_PATH = 'output'
 TIMEZONE = 'America/New_York'
 DEFAULT_LANG = 'en'
 
-USE_FOLDER_AS_CATEGORY = True
+AUTHOR_SAVE_AS = ''
+AUTHORS_SAVE_AS = ''
 
 ARTICLE_URL = '{category}/{slug}/'
 ARTICLE_SAVE_AS = '{category}/{slug}/index.html'
