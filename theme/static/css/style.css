@@ -31,7 +31,7 @@ a, a:active, a:visited {
 }
 
 a:hover {
-    color: #0b3765;
+    color: #1875d5;
 }
 
 .container {
@@ -118,6 +118,14 @@ main .container {
 .article-list p {
     margin: 0;
     padding: 0;
+}
+
+.writing-list a {
+    text-decoration: none;
+}
+
+.writing-list a:hover, .writing-list a:focus-visible {
+    text-decoration: underline;
 }
 
 article h2 {
