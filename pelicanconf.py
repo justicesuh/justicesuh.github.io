@@ -10,15 +10,14 @@ OUTPUT_PATH = 'output'
 TIMEZONE = 'America/New_York'
 DEFAULT_LANG = 'en'
 
+DIRECT_TEMPLATES = ['index', '404']
+
 EXTRA_PATH_METADATA = {
     'news': {'save_as': '', 'url': ''},
     'projects': {'save_as': '', 'url': ''},
 }
 
-ARCHIVES_SAVE_AS = ''
 AUTHOR_SAVE_AS = ''
-AUTHORS_SAVE_AS = ''
-TAGS_SAVE_AS = ''
 
 FEED_ALL_ATOM = None
 AUTHOR_FEED_ATOM = None
