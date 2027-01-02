@@ -10,7 +10,7 @@ OUTPUT_PATH = 'output'
 TIMEZONE = 'America/New_York'
 DEFAULT_LANG = 'en'
 
-DIRECT_TEMPLATES = ['index', '404']
+DIRECT_TEMPLATES = ['index']
 
 EXTRA_PATH_METADATA = {
     'news': {'save_as': '', 'url': ''},
