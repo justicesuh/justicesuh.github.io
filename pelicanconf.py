@@ -12,9 +12,12 @@ DEFAULT_LANG = 'en'
 
 DIRECT_TEMPLATES = ['index']
 
+STATIC_PATHS = ['images', 'extra/robots.txt']
+
 EXTRA_PATH_METADATA = {
     'news': {'save_as': '', 'url': ''},
     'projects': {'save_as': '', 'url': ''},
+    'extra/robots.txt': {'path': 'robots.txt'},
 }
 
 AUTHOR_SAVE_AS = ''
@@ -38,4 +41,8 @@ NAV_ITEMS = [
     ('Projects', 'projects/'),
     ('Writing', 'writing/'),
     ('News', 'news/'),
+]
+
+PLUGINS = [
+    'sitemap',
 ]
